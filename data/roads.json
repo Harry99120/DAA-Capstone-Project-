@@ -1,0 +1,15 @@
+[
+  {"u":"BASE","v":"HUB1","distance":6},
+  {"u":"BASE","v":"HUB2","distance":9},
+  {"u":"HUB1","v":"ZONE_A","distance":7},
+  {"u":"HUB1","v":"ZONE_B","distance":5},
+  {"u":"HUB2","v":"ZONE_C","distance":6},
+  {"u":"HUB2","v":"ZONE_D","distance":8},
+  {"u":"HUB2","v":"ZONE_E","distance":10},
+  {"u":"ZONE_A","v":"ZONE_B","distance":4},
+  {"u":"ZONE_B","v":"ZONE_C","distance":9},
+  {"u":"ZONE_C","v":"ZONE_D","distance":5},
+  {"u":"ZONE_D","v":"ZONE_E","distance":4},
+  {"u":"ZONE_A","v":"ZONE_D","distance":13},
+  {"u":"ZONE_B","v":"ZONE_E","distance":12}
+]

@@ -1,0 +1,58 @@
+
+========================================================================
+             DISASTER RELIEF LOGISTICS OPTIMIZER
+========================================================================
+
+PHASE 1 — SUPPLY PRIORITIZATION (MERGE SORT)
+------------------------------------------------------------------------
+ 1. S05  Medicine Boxes     dest=ZONE_B deadline=1  urgency=5  weight=4  value=110
+ 2. S02  First Aid Kits     dest=ZONE_B deadline=1  urgency=5  weight=5  value=100
+ 3. S01  Water Packs        dest=ZONE_A deadline=1  urgency=5  weight=8  value=95
+ 4. S07  Baby Food          dest=ZONE_C deadline=2  urgency=5  weight=5  value=90
+ 5. S08  Water Filters      dest=ZONE_D deadline=2  urgency=4  weight=6  value=85
+ 6. S03  Blankets           dest=ZONE_C deadline=2  urgency=4  weight=7  value=65
+ 7. S04  Rice Bags          dest=ZONE_D deadline=3  urgency=3  weight=10 value=80
+ 8. S09  Tarpaulins         dest=ZONE_A deadline=3  urgency=3  weight=9  value=60
+ 9. S06  Solar Lamps        dest=ZONE_E deadline=4  urgency=3  weight=3  value=55
+10. S10  Power Banks        dest=ZONE_E deadline=5  urgency=2  weight=2  value=45
+
+PHASE 2 — TRUCK LOAD SELECTION (0/1 KNAPSACK + DP)
+------------------------------------------------------------------------
+Truck capacity : 30 kg
+Selected weight: 30 kg
+Utilization    : 100.0%
+Maximum value  : 525
+Loaded items   : S05, S02, S01, S07, S08, S10
+
+PHASE 3 — SHORTEST PATHS (DIJKSTRA)
+------------------------------------------------------------------------
+BASE -> ZONE_A: 13.0 km | BASE -> HUB1 -> ZONE_A
+BASE -> ZONE_B: 11.0 km | BASE -> HUB1 -> ZONE_B
+BASE -> ZONE_C: 15.0 km | BASE -> HUB2 -> ZONE_C
+BASE -> ZONE_D: 17.0 km | BASE -> HUB2 -> ZONE_D
+BASE -> ZONE_E: 19.0 km | BASE -> HUB2 -> ZONE_E
+ZONE_B -> ZONE_A: 4.0 km | ZONE_B -> ZONE_A
+ZONE_B -> ZONE_C: 9.0 km | ZONE_B -> ZONE_C
+ZONE_B -> ZONE_D: 14.0 km | ZONE_B -> ZONE_C -> ZONE_D
+ZONE_B -> ZONE_E: 12.0 km | ZONE_B -> ZONE_E
+ZONE_A -> ZONE_C: 13.0 km | ZONE_A -> ZONE_B -> ZONE_C
+ZONE_A -> ZONE_D: 13.0 km | ZONE_A -> ZONE_D
+ZONE_A -> ZONE_E: 16.0 km | ZONE_A -> ZONE_B -> ZONE_E
+ZONE_C -> ZONE_D: 5.0 km | ZONE_C -> ZONE_D
+ZONE_C -> ZONE_E: 9.0 km | ZONE_C -> ZONE_D -> ZONE_E
+ZONE_D -> ZONE_E: 4.0 km | ZONE_D -> ZONE_E
+ZONE_E -> BASE: 19.0 km | ZONE_E -> HUB2 -> BASE
+
+PHASE 4 — MULTI-STOP RELIEF TOUR (NEAREST-NEIGHBOR TSP)
+------------------------------------------------------------------------
+Route         : BASE -> ZONE_B -> ZONE_A -> ZONE_C -> ZONE_D -> ZONE_E -> BASE
+Total distance: 56.0 km
+
+PHASE 5 — RUNTIME
+------------------------------------------------------------------------
+merge_sort_ms     : 0.0185 ms
+knapsack_ms       : 0.0451 ms
+routing_ms        : 0.1674 ms
+
+Planning status: COMPLETE
+========================================================================

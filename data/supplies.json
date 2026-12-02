@@ -1,0 +1,12 @@
+[
+  {"item_id":"S01","name":"Water Packs","destination":"ZONE_A","weight":8,"value":95,"urgency":5,"deadline":1},
+  {"item_id":"S02","name":"First Aid Kits","destination":"ZONE_B","weight":5,"value":100,"urgency":5,"deadline":1},
+  {"item_id":"S03","name":"Blankets","destination":"ZONE_C","weight":7,"value":65,"urgency":4,"deadline":2},
+  {"item_id":"S04","name":"Rice Bags","destination":"ZONE_D","weight":10,"value":80,"urgency":3,"deadline":3},
+  {"item_id":"S05","name":"Medicine Boxes","destination":"ZONE_B","weight":4,"value":110,"urgency":5,"deadline":1},
+  {"item_id":"S06","name":"Solar Lamps","destination":"ZONE_E","weight":3,"value":55,"urgency":3,"deadline":4},
+  {"item_id":"S07","name":"Baby Food","destination":"ZONE_C","weight":5,"value":90,"urgency":5,"deadline":2},
+  {"item_id":"S08","name":"Water Filters","destination":"ZONE_D","weight":6,"value":85,"urgency":4,"deadline":2},
+  {"item_id":"S09","name":"Tarpaulins","destination":"ZONE_A","weight":9,"value":60,"urgency":3,"deadline":3},
+  {"item_id":"S10","name":"Power Banks","destination":"ZONE_E","weight":2,"value":45,"urgency":2,"deadline":5}
+]
